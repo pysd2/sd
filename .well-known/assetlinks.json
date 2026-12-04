@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "dev.workers.sdn02sp.sd.twa",
+        "sha256_cert_fingerprints": ["E7:8C:2F:6C:6E:F9:B8:BB:EC:A2:92:60:CB:82:10:B5:83:52:7B:7A:F4:82:5F:23:27:8F:2F:4C:B2:AF:BB:6D"]
+      }
+    }]
